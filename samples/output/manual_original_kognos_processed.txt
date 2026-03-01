@@ -1,0 +1,60 @@
+====== KOGNOS: TEXTO TRADUZIDO (PT-BR) ======
+GUIA DE SOLUÇÃO DE PROBLEMAS: MOTOR X-9000
+Problema: Vibração excessiva durante a operação
+
+1. Verifique os parafusos de fixação. O torque de aperto deve ser estritamente de 120 Nm.
+2. Inspecionar os rolamentos quanto ao desgaste ou degradação da lubrificação. 
+3. Se a vibração persistir, verifique o equilíbrio do rotor. Execute o teste diagnóstico no modo 3.
+4. Aviso: Sempre desconecte a energia antes de remover o painel da carcaça. A falha em fazer isso pode resultar em choque elétrico.
+5. Em caso de código de erro E-44, substitua imediatamente o módulo sensor interno.
+
+
+====== KOGNOS: DIAGNÓSTICO DO EQUIPAMENTO ======
+### Diagnóstico de Falhas - Motor X-9000
+
+**Problema: Vibração excessiva durante a operação**
+
+1. **Verificação dos Parafusos de Fixação**
+   - Confirmar se todos os parafusos estão devidamente fixados.
+   - O torque de aperto deve ser de **120 Nm**.
+
+2. **Inspeção dos Rolamentos**
+   - Verificar se há desgaste nos rolamentos.
+   - Checar a degradação da lubrificação nos rolamentos.
+
+3. **Teste de Equilíbrio do Rotor**
+   - Se a vibração continuar, realizar a verificação do equilíbrio do rotor.
+   - Executar o teste diagnóstico no **modo 3**.
+
+4. **Segurança ao Trabalhar no Equipamento**
+   - **Desconectar a energia** antes de remover o painel da carcaça.
+   - Lembrar que a falha em desconectar a energia pode resultar em **choque elétrico**.
+
+5. **Código de Erro E-44**
+   - Em caso de aparecimento do código de erro **E-44**, proceder com a substituição do **módulo sensor interno** imediatamente.
+
+---
+
+### Cheat Sheet de Manutenção - Motor X-9000
+
+#### Procedimentos Rápidos para Diagnóstico de Vibração
+
+- **Parafusos de Fixação**
+  - Torque: **120 Nm**
+  - Verificar todos os parafusos.
+
+- **Rolamentos**
+  - Inspecionar desgaste.
+  - Checar lubrificação.
+
+- **Teste de Equilíbrio**
+  - Se a vibração persistir, realizar teste no **modo 3**.
+
+- **Segurança**
+  - **Desconectar energia** antes de intervenções.
+  - Cuidado com choque elétrico.
+
+- **Código de Erro**
+  - **E-44**: Substituir módulo sensor interno.
+
+Utilize este guia para facilitar a identificação e resolução de problemas no Motor X-9000.

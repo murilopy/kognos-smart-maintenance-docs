@@ -1,0 +1,8 @@
+TROUBLESHOOTING GUIDE: MOTOR X-9000
+Issue: Excessive vibration during operation
+
+1. Check mounting bolts. Tightening torque should be strictly 120 Nm.
+2. Inspect bearings for wear or lubrication degradation. 
+3. If vibration persists, verify rotor balance. Run diagnostic test mode 3.
+4. Warning: Always disconnect power before removing the housing panel. Failure to do so can result in electrical shock.
+5. In case of error code E-44, replace the internal sensor module immediately.
